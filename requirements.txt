@@ -1,0 +1,3 @@
+cd ~/Desktop/MLDS401_Final_Project
+conda activate mlds401final
+python -m pip freeze > requirements.txt
